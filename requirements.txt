@@ -1,0 +1,3 @@
+# Core dependencies for audio transcription
+openai>=2.15.0
+python-dotenv>=1.0.0
